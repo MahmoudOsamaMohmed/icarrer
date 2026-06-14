@@ -1,0 +1,85 @@
+:root {
+    --page-bg: #f4f6f8;
+    --ink: #1f2933;
+    --muted: #667085;
+    --line: #d9e2ec;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--page-bg);
+    color: var(--ink);
+}
+
+.app-shell {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px 16px;
+}
+
+.auth-shell {
+    max-width: 420px;
+    margin: 8vh auto;
+    padding: 0 16px;
+}
+
+.panel {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(31, 41, 51, 0.06);
+}
+
+.panel-header {
+    border-bottom: 1px solid var(--line);
+    padding: 18px 20px;
+}
+
+.panel-body {
+    padding: 20px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.brand-mark {
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.status-badge {
+    min-width: 96px;
+}
+
+.ticket-description {
+    white-space: pre-wrap;
+}
+
+.stat-tile {
+    border-left: 4px solid #0d6efd;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+@media (max-width: 720px) {
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .table-responsive {
+        font-size: 0.92rem;
+    }
+}
